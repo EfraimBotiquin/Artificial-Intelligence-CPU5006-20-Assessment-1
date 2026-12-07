@@ -14,7 +14,7 @@ A majority-label baseline is also evaluated for comparison. The experiment uses 
 - `adult_rule_based_experiment.py` – Python source code for data preparation, both rule systems, the baseline, and evaluation metrics.
 - `adult.csv` – Adult Census Income dataset used in the experiment.
 - `requirements.txt` – Python package dependencies.
-- `results/experiment_results.txt` – Saved output from running the experiment.
+- `experiment_results.txt` – Saved output from running the experiment.
 
 ## How to Run
 
@@ -33,7 +33,7 @@ A majority-label baseline is also evaluated for comparison. The experiment uses 
 3. Run the experiment and save its output:
 
    ```bash
-   python adult_rule_based_experiment.py > results/experiment_results.txt
+   python adult_rule_based_experiment.py > experiment_results.txt
    ```
 
 The script expects `adult.csv` to be in the same folder as the Python file. The results file will contain the dataset summary, learned OneR rules, and test-set evaluation results.
