@@ -45,3 +45,7 @@ The experiment uses the Adult Census Income dataset. It contains 32,561 records 
 ## AI Assistance Declaration
 
 ChatGPT was used to support code review and clarification of the rules. The report also acknowledges its use for code development and explanation, and for proofreading. An AI-use comment is included in the Python source code.
+
+## Video Link
+
+https://drive.google.com/drive/folders/1cvLOa8DzMrtQ9LTBC4WkfoVNd2ex1hJk?usp=sharing
